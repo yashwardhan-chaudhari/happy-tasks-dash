@@ -13,6 +13,10 @@ export default {
       },
     },
     extend: {
+      fontFamily: {
+        sans: ['Inter', 'system-ui', 'sans-serif'],
+        mono: ['JetBrains Mono', 'monospace'],
+      },
       colors: {
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
@@ -57,6 +61,11 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        task: {
+          complete: "hsl(var(--task-complete))",
+          pending: "hsl(var(--task-pending))",
+        },
+        "surface-hover": "hsl(var(--surface-hover))",
       },
       borderRadius: {
         lg: "var(--radius)",
